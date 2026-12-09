@@ -78,6 +78,7 @@ function go(p){page=p;slot='전체';selected=null;render();$('courses').scrollTo
 function render(){
  const p=pages.find(x=>x[0]===page);
  document.querySelector('.main').classList.toggle('catalog-mode',page!=='home'&&page!=='guide'&&page!=='cert');
+ document.querySelector('.main').classList.toggle('cert-mode',page==='cert');
  $('eyebrow').textContent=p[2];$('heading').textContent=p[3];$('sub').textContent=p[4];
  $('nav').innerHTML=pages.map(x=>`<button data-p="${x[0]}" class="${x[0]===page?'active':''}">${x[1]}</button>`).join('');
  $('home').classList.toggle('hidden',page!=='home');$('guide').classList.toggle('hidden',page!=='guide');$('catalog').classList.toggle('hidden',page==='home'||page==='guide'||page==='cert');$('certificates').classList.toggle('hidden',page!=='cert');
