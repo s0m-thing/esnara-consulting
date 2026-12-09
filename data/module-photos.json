@@ -1,0 +1,42 @@
+{
+  "korean": [
+    "bib",
+    "home"
+  ],
+  "western": [
+    "omelet",
+    "salad",
+    "pasta"
+  ],
+  "japanese": [
+    "sushi"
+  ],
+  "bread": [
+    "bagel"
+  ],
+  "pastry": [
+    "madeleine"
+  ],
+  "healthy": [
+    "sour",
+    "ciabatta"
+  ],
+  "dessert": [
+    "financier",
+    "tiramisu"
+  ],
+  "brunch": [
+    "pasta",
+    "lasagna"
+  ],
+  "homefood": [
+    "banchan",
+    "home"
+  ],
+  "side": [
+    "banchan"
+  ],
+  "cake": [
+    "cake"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "bib": {
+    "file": "Sanchae_Bibimbap_in_homemade_style.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sanchae_Bibimbap_in_homemade_style.jpg/330px-Sanchae_Bibimbap_in_homemade_style.jpg",
+    "label": "비빔밥",
+    "author": "Real rism",
+    "license": "CC0"
+  },
+  "banchan": {
+    "file": "Banchan.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Banchan.jpg/960px-Banchan.jpg",
+    "label": "한식 반찬",
+    "author": "국립국어원",
+    "license": "CC BY-SA 2.0 KR"
+  },
+  "home": {
+    "file": "Korean.food-Bibimbap.Kimchi.Jjigae.Banchan.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Korean.food-Bibimbap.Kimchi.Jjigae.Banchan.jpg/960px-Korean.food-Bibimbap.Kimchi.Jjigae.Banchan.jpg",
+    "label": "한식 상차림",
+    "author": "kk+",
+    "license": "CC BY 2.0"
+  },
+  "omelet": {
+    "file": "Omelette-Plate.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Omelette-Plate.jpg/960px-Omelette-Plate.jpg",
+    "label": "오믈렛",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0"
+  },
+  "salad": {
+    "file": "A_Caesar_salad.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/A_Caesar_salad.jpg/960px-A_Caesar_salad.jpg",
+    "label": "시저샐러드",
+    "author": "Altitonantis",
+    "license": "CC0"
+  },
+  "sushi": {
+    "file": "SushiClose.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/SushiClose.jpg",
+    "label": "생선초밥",
+    "author": "Marius Fiskum",
+    "license": "CC BY 3.0"
+  },
+  "bagel": {
+    "file": "Fresh_bagels_in_the_market.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Fresh_bagels_in_the_market.jpg/960px-Fresh_bagels_in_the_market.jpg",
+    "label": "베이글",
+    "author": "Shirlyvalt",
+    "license": "CC BY-SA 4.0"
+  },
+  "sour": {
+    "file": "Sourdough_Bread_Loaf.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sourdough_Bread_Loaf.jpg/960px-Sourdough_Bread_Loaf.jpg",
+    "label": "천연발효 빵",
+    "author": "Agelaia",
+    "license": "CC BY 4.0"
+  },
+  "ciabatta": {
+    "file": "Ciabatta_Bread.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Ciabatta_Bread.jpg/960px-Ciabatta_Bread.jpg",
+    "label": "치아바타",
+    "author": "Key West Wedding Photography",
+    "license": "CC BY 2.0"
+  },
+  "madeleine": {
+    "file": "Madeleines_pic.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Madeleines_pic.jpg",
+    "label": "마들렌",
+    "author": "Ruth",
+    "license": "CC BY-SA 4.0"
+  },
+  "financier": {
+    "file": "Financiers.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Financiers.jpg/1280px-Financiers.jpg",
+    "label": "휘낭시에",
+    "author": "Fanny Schertzer",
+    "license": "CC BY-SA 3.0"
+  },
+  "tiramisu": {
+    "file": "Tiramisu_cake.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Tiramisu_cake.jpg/500px-Tiramisu_cake.jpg",
+    "label": "티라미수케이크",
+    "author": "Sonny doe",
+    "license": "CC BY-SA 4.0"
+  },
+  "cake": {
+    "file": "Fondant_Cake_decorated_with_flowers.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fondant_Cake_decorated_with_flowers.jpg/500px-Fondant_Cake_decorated_with_flowers.jpg",
+    "label": "장식 케이크",
+    "author": "Alicia Zinn",
+    "license": "CC0"
+  },
+  "pasta": {
+    "file": "Pasta_Carbonara.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Pasta_Carbonara.jpg/960px-Pasta_Carbonara.jpg",
+    "label": "크림 파스타",
+    "author": "Kabu Sawsaw",
+    "license": "CC BY-SA 4.0"
+  },
+  "lasagna": {
+    "file": "Lasagne_piece.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Lasagne_piece.jpg/500px-Lasagne_piece.jpg",
+    "label": "라자냐",
+    "author": "Donna Alvita",
+    "license": "CC BY-SA 4.0"
+  }
+}
