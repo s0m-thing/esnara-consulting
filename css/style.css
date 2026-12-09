@@ -69,4 +69,33 @@ body{letter-spacing:-.025em}.sidebar{gap:44px;padding:40px 24px}.nav{gap:12px}.n
 @media(max-width:800px){.catalog-mode .workspace{grid-template-columns:1fr}.catalog-mode .detail{padding:22px}.detail .description p{font-size:17px}}
 
 /* Separate certificate catalog and consolidated image attribution */
-.certpage{padding:32px;min-height:0;overflow:visible;margin:0 0 20px}.cert-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}.cert-tabs button{font-size:17px;padding:12px 18px}.cert-intro h2,.cert-common h2{font-size:30px;margin:12px 0 16px}.cert-intro>p,.cert-common>p{font-size:18px;line-height:1.75;color:#44564a}.cert-exams{margin:24px 0}.cert-exams article{padding:24px}.cert-exams article strong{display:block;margin-top:12px;font-size:19px}.cert-links{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 32px}.cert-links a,.cert-links button{background:#eaf1e9;color:#244e3e;border:1px solid #d9e5d8;border-radius:10px;padding:12px 16px;font:inherit;font-weight:650;text-decoration:none}.cert-links a:hover,.cert-links button:hover{background:#dce9dc}.cert-menu{margin-top:28px}.cert-menu .menugrid{grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}.cert-menu .menugrid article{padding:18px}.cert-menu h4{font-size:17px}.cert-menu p{font-size:15px;line-height:1.6}.cert-note{font-size:14px!important;color:#68766b!important;line-height:1.65}.cert-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:20px}.cert-steps>div,.cert-locations article{border:1px solid #e0e8df;border-radius:12px;background:#f7f9f6;padding:20px}.cert-steps span{font-size:15px;color:#548269;font-weight:750}.cert-steps p{font-size:17px;line-height:1.6;margin:8px 0 0}.cert-locations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cert-locations h3{font-size:23px;margin:12px 0}.cert-locations small{font-size:15px;color:#57745f}.cert-locations p{font-size:17px;line-height:1.7}.cert-locations a,.photo-credits a{color:#285b44}.credits-toggle{font:inherit;color:inherit;background:none;border:0;text-decoration:underline;padding:0 6px;white-space:nowrap}.photo-credits{padding:24px;margin:12px 0}.credits-list{display:grid;gap:10px;font-size:14px;line-height:1.6}@media(max-width:800px){.certpage{padding:18px}.cert-locations{grid-template-columns:1fr}}
+.certpage{padding:32px;min-height:0;overflow:visible;margin:0 0 20px}.cert-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}.cert-tabs button{font-size:17px;padding:12px 18px}.cert-intro h2,.cert-common h2{font-size:30px;margin:12px 0 16px}.cert-intro>p,.cert-common>p{font-size:18px;line-height:1.75;color:#44564a}.cert-exams{margin:24px 0}.cert-exams article{padding:24px}.cert-exams article strong{display:block;margin-top:12px;font-size:19px}.cert-links{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 32px}.cert-links a,.cert-links button{background:#eaf1e9;color:#244e3e;border:1px solid #d9e5d8;border-radius:10px;padding:12px 16px;font:inherit;font-weight:650;text-decoration:none}.cert-links a:hover,.cert-links button:hover{background:#dce9dc}.cert-menu{margin-top:28px}.cert-menu .menugrid{grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}.cert-menu .menugrid article{padding:18px}.cert-menu h4{font-size:17px}.cert-menu p{font-size:15px;line-height:1.6}.cert-note{font-size:14px!important;color:#68766b!important;line-height:1.65}.cert-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:20px}.cert-steps>div,.cert-locations article{border:1px solid #e0e8df;border-radius:12px;background:#f7f9f6;padding:20px}.cert-steps span{font-size:15px;color:#548269;font-weight:750}.cert-steps p{font-size:17px;line-height:1.6;margin:8px 0 0}.cert-locations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cert-locations h3{font-size:23px;margin:12px 0}.cert-locations small{font-size:15px;color:#57745f}.cert-locations p{font-size:17px;line-height:1.7}.cert-locations a{color:#285b44}@media(max-width:800px){.certpage{padding:18px}.cert-locations{grid-template-columns:1fr}}
+
+/* Certificate page: document flow rather than shrinking flex panels. */
+.main:not(.catalog-mode) > .top,
+.main:not(.catalog-mode) > .hero,
+.main:not(.catalog-mode) > .homegrid,
+.main:not(.catalog-mode) > .guidebox,
+.main:not(.catalog-mode) > .foot { flex-shrink: 0; }
+#certificates:not(.hidden) {
+ display: block; flex: 0 0 auto; width: 100%; height: auto;
+ min-height: max-content; min-width: 0; overflow: visible;
+ background: #fff; border: 1px solid #e1e5df; border-radius: 16px;
+ padding: clamp(22px, 2.3vw, 36px); margin: 0 0 20px;
+}
+#certificates #cert-body { display: block; width: 100%; min-width: 0; height: auto; overflow: visible; }
+#certificates .cert-tabs { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 0 0 30px; }
+#certificates .cert-tabs button { flex: 0 1 auto; min-width: 0; white-space: normal; line-height: 1.5; overflow-wrap: anywhere; }
+#certificates .cert-intro, #certificates .cert-common, #certificates .cert-menu { position: static; height: auto; min-width: 0; overflow: visible; }
+#certificates h2 { font-size: 30px; line-height: 1.4; margin: 14px 0 16px; }
+#certificates .cert-exams { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: 18px; }
+#certificates .cert-exams article { min-width: 0; height: auto; padding: 24px; }
+#certificates .cert-exams h3, #certificates .cert-exams p, #certificates .cert-exams strong, #certificates .cert-exams small { position: static; line-height: 1.6; white-space: normal; overflow-wrap: anywhere; }
+#certificates .cert-menu .menugrid { grid-template-columns: repeat(auto-fit,minmax(min(100%,245px),1fr)); align-items: stretch; }
+#certificates .menugrid article { min-width: 0; height: auto; align-items: flex-start; }
+#certificates .menugrid article > div { flex: 1 1 0; min-width: 0; }
+#certificates .menunum { flex: 0 0 auto; }
+#certificates .menugrid h4, #certificates .menugrid p, #certificates .cert-locations p, #certificates .cert-steps p { white-space: normal; overflow-wrap: anywhere; line-height: 1.65; }
+#certificates .cert-links { align-items: stretch; }
+#certificates .cert-links a, #certificates .cert-links button { white-space: normal; line-height: 1.5; }
+@media(max-width: 760px) { #certificates .cert-exams { grid-template-columns: 1fr; } #certificates h2 {font-size:24px;} }
