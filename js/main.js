@@ -3,7 +3,7 @@ async function loadData(path){const response=await fetch(path);if(!response.ok)t
 const [data,curriculum,photoData,modulePhotos]=await Promise.all(['courses','curriculum','photos','module-photos'].map(n=>loadData('./data/'+n+'.json')));
 
 
-const pages=[['home','홈','HOME','새로운 배움, 새로운 가능성.','나에게 맞는 교육과정을 함께 찾아보세요.'],['조리','조리 교육과정','COOKING','조리의 기본부터 실무까지','요리 · 브런치 · 수제반찬'],['제과제빵','제과제빵 교육과정','BAKERY','빵과 디저트, 새로운 기술을 배우다','제과제빵 · 디저트 · 케이크'],['일반','일반 교육과정','REGULAR CLASS','내 일정에 맞는 배움','평일 저녁반 & 주말반 상시개강'],['cert','자격증','CERTIFICATE','국가기술자격증 안내','시험 품목 · 접수 방법 · 대전 시험장']];
+const pages=[['home','홈','HOME','새로운 배움, 새로운 가능성.','나에게 맞는 교육과정을 함께 찾아보세요.'],['조리','조리 교육과정','COOKING','조리의 기본부터 실무까지','요리 · 브런치 · 수제반찬'],['제과제빵','제과제빵 교육과정','BAKERY','빵과 디저트, 새로운 기술을 배우다','제과제빵 · 디저트 · 케이크'],['일반','일반 교육과정','REGULAR CLASS','내 일정에 맞는 배움','평일 저녁반 & 주말반 상시개강'],['funding','국비지원 안내','GOVERNMENT FUNDING','국비지원 안내','국민내일배움카드 신청부터 수강 등록까지'],['cert','자격증','CERTIFICATE','국가기술자격증 안내','시험 품목 · 접수 방법 · 대전 시험장']];
 let page='home',slot='전체',selected=null,selectedRate=55,selectedCert='korean';
 const $=id=>document.getElementById(id);
 const money=v=>v.toLocaleString('ko-KR')+'원';
@@ -77,13 +77,13 @@ function renderCertificates(){
 function go(p){page=p;slot='전체';selected=null;render();$('courses').scrollTop=0;$('detail').scrollTop=0;document.querySelector('.detail-content')?.scrollTo(0,0);document.querySelector('.main').scrollTop=0;}
 function render(){
  const p=pages.find(x=>x[0]===page);
- document.querySelector('.main').classList.toggle('catalog-mode',page!=='home'&&page!=='cert');
+ document.querySelector('.main').classList.toggle('catalog-mode',page!=='home'&&page!=='cert'&&page!=='funding');
  document.querySelector('.main').classList.toggle('cert-mode',page==='cert');
  $('eyebrow').textContent=p[2];$('heading').textContent=p[3];$('sub').textContent=p[4];
  $('nav').innerHTML=pages.map(x=>`<button data-p="${x[0]}" class="${x[0]===page?'active':''}">${x[1]}</button>`).join('');
- $('home').classList.toggle('hidden',page!=='home');$('catalog').classList.toggle('hidden',page==='home'||page==='cert');$('certificates').classList.toggle('hidden',page!=='cert');
+ $('home').classList.toggle('hidden',page!=='home');$('catalog').classList.toggle('hidden',page==='home'||page==='cert'||page==='funding');$('certificates').classList.toggle('hidden',page!=='cert');$('funding').classList.toggle('hidden',page!=='funding');
  $('home').innerHTML=pages.slice(1).map(x=>`<button class="homecard" data-p="${x[0]}"><div class="eyebrow">${x[2]}</div><b>${x[1]}</b><span>${x[4]}</span></button>`).join('');
- if(page==='cert'){renderCertificates();return;}if(page==='home')return;
+ if(page==='cert'){renderCertificates();return;}if(page==='home'||page==='funding')return;
  let base=data.filter(d=>d.category===page&&status(d)!=='종료');
  let filters=['전체',...['오전','오후','저녁','주말'].filter(s=>base.some(d=>d.slot===s))];
  $('tabs').innerHTML=page==='일반'?'':filters.map(s=>`<button data-s="${s}" class="${s===slot?'on':''}">${s}</button>`).join('');
