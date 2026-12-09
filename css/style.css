@@ -110,3 +110,8 @@ body{letter-spacing:-.025em}.sidebar{gap:44px;padding:40px 24px}.nav{gap:12px}.n
 #certificates #cert-body{display:flow-root!important;position:static!important;width:100%;height:auto!important;max-height:none!important;min-height:0!important;overflow:visible!important;contain:none!important;}
 .main:not(.catalog-mode)>.foot{display:block;position:static!important;margin:16px 0 14px;line-height:1.6;}
 @media(max-width:800px){.main:not(.catalog-mode)>.hero{padding:22px;}}
+
+/* Keep the academy name on two intentional, unbroken lines. */
+.sidefoot{word-break:keep-all;overflow-wrap:normal;line-height:1.8;min-width:0;}
+.sidefoot-name{margin-bottom:5px;}
+.sidefoot-name span{display:block;white-space:nowrap;font-size:13px;letter-spacing:-.025em;}
