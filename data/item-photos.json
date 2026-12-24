@@ -21,5 +21,19 @@
     "장국죽": [
       "./assets/items/korean/jangguk-juk.webp"
     ]
+  },
+  "side": {
+    "배추겉절이": [
+      "./assets/items/side/baechu-geotjeori.webp"
+    ],
+    "생선커틀렛": [
+      "./assets/items/side/fish-cutlet.webp"
+    ],
+    "파김치": [
+      "./assets/items/side/pa-kimchi.webp"
+    ],
+    "화이트라구파스타": [
+      "./assets/items/side/white-ragu-pasta.webp"
+    ]
   }
 }
