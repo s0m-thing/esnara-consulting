@@ -447,7 +447,10 @@
     "fee": 684000,
     "group": false,
     "existing": false,
-    "period": "1/13 ~ 2/15"
+    "period": "1/13 ~ 2/15",
+    "rateAmounts": {
+      "45": 300960
+    }
   },
   {
     "id": 30,
