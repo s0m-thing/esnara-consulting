@@ -1,0 +1,25 @@
+{
+  "korean": {
+    "풋고추전": [
+      "./assets/items/korean/stuffed-green-pepper-jeon.webp"
+    ],
+    "더덕생채": [
+      "./assets/items/korean/deodeok-saengchae.webp"
+    ],
+    "두부젓국찌개": [
+      "./assets/items/korean/tofu-jeotguk-jjigae.webp"
+    ],
+    "북어구이": [
+      "./assets/items/korean/grilled-dried-pollack.webp"
+    ],
+    "완자탕": [
+      "./assets/items/korean/wanja-tang.webp"
+    ],
+    "육원전": [
+      "./assets/items/korean/yukwon-jeon.webp"
+    ],
+    "장국죽": [
+      "./assets/items/korean/jangguk-juk.webp"
+    ]
+  }
+}
