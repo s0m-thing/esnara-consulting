@@ -448,9 +448,7 @@
     "group": false,
     "existing": false,
     "period": "1/13 ~ 2/15",
-    "rateAmounts": {
-      "45": 300960
-    }
+    "defaultRate": 44
   },
   {
     "id": 30,
