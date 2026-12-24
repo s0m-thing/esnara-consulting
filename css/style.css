@@ -208,13 +208,8 @@ html[lang="ko"],body,button,input,select,textarea{word-break:keep-all;overflow-w
 @media(max-width:1200px){.item-photo-thumb{flex-basis:82px;width:82px}}
 @media(max-width:720px){.item-photo-thumb{flex-basis:104px;width:104px}.academy-gallery .food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zoom-photo-header{padding:12px 15px}}
 
-/* Photo collections are available even between scheduled course dates. */
-.photo-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
-.photo-shortcuts:empty{display:none}
-.photo-shortcut{background:#eaf1e9;border:1px solid #d3e1d2;border-radius:10px;color:#244e3e;font:inherit;font-size:15px;font-weight:750;padding:11px 15px;word-break:keep-all}
-.photo-shortcut:hover{background:#dce9dc;border-color:#71917d}
-.photo-shortcut:focus-visible{outline:3px solid #447d66;outline-offset:3px}
-.collection-gallery .food-gallery.expanded .food-grid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
-.collection-gallery .food-gallery.expanded .food-gallery-head{max-width:none}
-.collection-gallery .item-photo-tile{width:100%}
-@media(max-width:800px){.collection-gallery .food-gallery.expanded .food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo-shortcuts{margin-left:0}}
+
+/* Keep actual practice photographs prominent in the existing course detail. */
+.detail .academy-gallery{padding-top:0;border-top:0;margin-top:10px}
+.detail .academy-gallery .food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.detail .academy-gallery .food-photo figcaption strong{word-break:keep-all;overflow-wrap:anywhere}
